@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/blinjrm/detection-datasets/main/images/dd_logo.png" alt="logo" width="100"/>
@@ -212,7 +214,7 @@ Once the dataset is ready, you can write it to the local filesystem in a given f
 dd.to_disk(
     dataset_format='yolo',
     name='MY_DATASET_NAME',
-    path='DIRECTORY_TO_WRITE_TO',
+    absolute_path='DIRECTORY_TO_WRITE_TO',
 )
 ```
 
